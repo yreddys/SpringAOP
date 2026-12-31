@@ -1,7 +1,8 @@
 # Resolving Merge Conflicts in `test4` with `main`
 
 Follow the below steps to resolve merge conflicts between the `main` branch and the `test4` branch.
-
+Here **Target Branch** is Main 
+**Source Branch** is test4
 ### Step 1: Switch to the `test4` branch
 
 ```bash
